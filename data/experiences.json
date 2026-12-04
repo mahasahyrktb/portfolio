@@ -1,0 +1,84 @@
+[
+  {
+    "period": "11/2021 — Aujourd’hui",
+    "title": "Administrateur réseau & système",
+    "company": "Taratasy",
+    "description": "Administration de l’environnement Microsoft 365, des postes de travail, des serveurs Linux d’hébergement web et du réseau de l’entreprise.",
+    "highlights": [
+      "Gestion des identités dans Entra ID et Microsoft 365 : création et suppression de comptes, groupes, droits, licences, utilisateurs invités et externes",
+      "Gestion des postes avec Intune : inscription des appareils, déploiement de stratégies (scripts PowerShell / Batch ou profils de configuration) et stratégies de mise à jour",
+      "Administration des serveurs Linux (CentOS, AlmaLinux) sous WHM / cPanel : gestion des IP et des autorisations, quotas, bande passante, certificats SSL, reverse proxy",
+      "Sécurisation des serveurs : CSF / LFD, ModSecurity, Host Access Control, pare-feu, et protection des postes avec Microsoft Defender (EDR)",
+      "Sauvegardes incrémentielles des serveurs, conteneurs Docker / Portainer et supervision avec Grafana et Prometheus",
+      "Maintenance des sites web (WordPress, Joomla, PrestaShop) : mises à jour, vérifications, débogage et correction de bugs",
+      "Réseau : SD-WAN Cisco Meraki, VPN site à site et nomade (OpenVPN), VLAN",
+      "Automatisation avec Power Automate, Power Apps et Microsoft Graph, et mise en place d’agents IA (RAG)"
+    ],
+    "tags": [
+      "Microsoft 365",
+      "Entra ID",
+      "Intune",
+      "WHM / cPanel",
+      "Docker",
+      "Meraki",
+      "PowerShell"
+    ]
+  },
+  {
+    "period": "10/2020 — 2021",
+    "title": "Gestionnaire parc informatique & réseau interne",
+    "company": "BLUELINE Madagascar",
+    "description": "Responsable du système d’information et du parc informatique (+200 postes) des agences Blueline sur 3 sites : Antananarivo (2 sites) et Tamatave.",
+    "highlights": [
+      "Administration et maintien en conditions opérationnelles du système d’information",
+      "Gestion des réseaux locaux et des accès internet, supervision de l’infrastructure technique",
+      "Application de la politique de sécurité : droits d’accès, protection et sauvegarde des données",
+      "Suivi des incidents via ticketing, du signalement à la clôture, et support aux utilisateurs",
+      "Gestion des stocks (postes, téléphonie, imprimantes) et coordination des activités informatiques"
+    ],
+    "tags": [
+      "Parc +200 postes",
+      "Réseau",
+      "Sécurité",
+      "Sauvegarde",
+      "Téléphonie"
+    ]
+  },
+  {
+    "period": "12/2018 — 03/2020",
+    "title": "Administrateur réseau et système",
+    "company": "RAMARTOUR Madagascar",
+    "description": "Administration et maintenance du système d’information d’un parc de plus de 50 postes.",
+    "highlights": [
+      "Mise en place d’un VPN et de la supervision réseau (Net Monitor)",
+      "Gestion des comptes et des accès, du serveur web et des sauvegardes",
+      "Maintenance et réparation du matériel, support utilisateurs (logiciel et matériel)"
+    ],
+    "tags": [
+      "VPN",
+      "Supervision",
+      "Serveur web",
+      "Support"
+    ]
+  },
+  {
+    "period": "2015",
+    "title": "Aide technicien",
+    "company": "TechnoAlarme",
+    "description": "Installation de systèmes de sécurité : caméras, alarmes et détecteurs.",
+    "tags": [
+      "Vidéosurveillance",
+      "Alarmes"
+    ]
+  },
+  {
+    "period": "2014",
+    "title": "Stage",
+    "company": "ASECNA Madagascar — Aéroport d’Ivato",
+    "description": "Identification des balises de navigation aérienne et suivi du fonctionnement des groupes électrogènes.",
+    "tags": [
+      "Radionavigation",
+      "Énergie"
+    ]
+  }
+]

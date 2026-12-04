@@ -1,0 +1,17 @@
+[
+  {
+    "code": "MG",
+    "title": "Malagasy",
+    "description": "Langue maternelle."
+  },
+  {
+    "code": "FR",
+    "title": "Français",
+    "description": "Parlé et écrit — niveau scolaire."
+  },
+  {
+    "code": "EN",
+    "title": "Anglais",
+    "description": "Plutôt écrit."
+  }
+]

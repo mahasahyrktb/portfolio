@@ -1,0 +1,40 @@
+{
+  "name": "Tsilavo Mahasahy RAKOTOBE",
+  "firstName": "Tsilavo Mahasahy",
+  "lastName": "RAKOTOBE",
+  "role": "Network & Systems Administrator",
+  "location": "Antananarivo, Madagascar",
+  "personal": {
+    "birthDate": "1989-05-31",
+    "birthPlace": "Tuléar, Madagascar",
+    "family": "Married, 2 children",
+    "cin": "103011005427",
+    "address": "Lot II N 189 B bis DA Besarery, Antananarivo 101"
+  },
+  "bio": "Network and systems administrator with a Master’s degree in telecommunications and networks. I manage Microsoft 365 environments (Entra ID, Intune), Linux web hosting servers and multi-site networks, with a constant focus on security, availability and automation. Reliable and highly responsible, I stay calm and focused when handling incidents. Dynamic and motivated, I enjoy teamwork and collaborating to find the best solutions.",
+  "email": "mahasahy.rktb@gmail.com",
+  "email2": "tsilavo.sahy@gmail.com",
+  "phone": "+261 34 82 780 02",
+  "interests": [
+    {
+      "icon": "book",
+      "title": "Technical reading",
+      "description": "Keeping up with technology."
+    },
+    {
+      "icon": "chess",
+      "title": "Chess",
+      "description": "Passionate chess player."
+    },
+    {
+      "icon": "basketball",
+      "title": "Basketball",
+      "description": "Team sport."
+    },
+    {
+      "icon": "run",
+      "title": "Running",
+      "description": "Endurance sport."
+    }
+  ]
+}

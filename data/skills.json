@@ -1,0 +1,345 @@
+{
+  "groups": [
+    {
+      "title": "Microsoft 365 & identités",
+      "items": [
+        {
+          "name": "Microsoft Entra ID (Azure AD)",
+          "detail": "Annuaire cloud Microsoft : comptes, groupes, accès et invités externes."
+        },
+        {
+          "name": "Microsoft 365",
+          "detail": "Suite collaborative : gestion des utilisateurs, licences et services."
+        },
+        {
+          "name": "Exchange",
+          "detail": "Messagerie Microsoft : boîtes mail, alias, règles de transport."
+        },
+        {
+          "name": "Teams",
+          "detail": "Messagerie instantanée, réunions et collaboration d’équipe."
+        },
+        {
+          "name": "SharePoint",
+          "detail": "Partage et gestion de documents pour les équipes."
+        },
+        {
+          "name": "Power Automate",
+          "detail": "Automatisation de tâches et de flux de travail sans code."
+        },
+        {
+          "name": "Power Apps",
+          "detail": "Création d’applications métier simples sans code."
+        },
+        {
+          "name": "Microsoft Graph",
+          "detail": "API Microsoft pour automatiser la gestion de Microsoft 365."
+        }
+      ]
+    },
+    {
+      "title": "Postes de travail & support",
+      "items": [
+        {
+          "name": "Intune",
+          "detail": "Gestion des appareils : inscription, stratégies, mises à jour."
+        },
+        {
+          "name": "Fleet",
+          "detail": "Inventaire et suivi de l’état des postes (osquery)."
+        },
+        {
+          "name": "GLPI",
+          "detail": "Inventaire du parc informatique et gestion des tickets."
+        },
+        {
+          "name": "osTicket",
+          "detail": "Gestion des demandes et incidents des utilisateurs."
+        },
+        {
+          "name": "Microsoft Defender (EDR)",
+          "detail": "Détection et réponse aux menaces sur les postes."
+        },
+        {
+          "name": "KeePass",
+          "detail": "Coffre-fort sécurisé pour les mots de passe."
+        },
+        {
+          "name": "TeamViewer",
+          "detail": "Prise en main à distance pour le support utilisateur."
+        }
+      ]
+    },
+    {
+      "title": "Systèmes",
+      "items": [
+        {
+          "name": "Linux (CentOS, AlmaLinux, Debian)",
+          "detail": "Administration de serveurs Linux en production."
+        },
+        {
+          "name": "Windows",
+          "detail": "Installation, configuration et dépannage des postes Windows."
+        },
+        {
+          "name": "macOS",
+          "detail": "Prise en charge et configuration des postes Apple."
+        },
+        {
+          "name": "Android",
+          "detail": "Configuration et gestion des appareils mobiles."
+        }
+      ]
+    },
+    {
+      "title": "Serveurs & hébergement web",
+      "items": [
+        {
+          "name": "WHM / cPanel",
+          "detail": "Administration de serveurs d’hébergement web mutualisé."
+        },
+        {
+          "name": "Apache",
+          "detail": "Serveur web : virtual hosts, modules, configuration."
+        },
+        {
+          "name": "OpenLiteSpeed",
+          "detail": "Serveur web performant pour sites PHP et WordPress."
+        },
+        {
+          "name": "Docker",
+          "detail": "Déploiement d’applications dans des conteneurs."
+        },
+        {
+          "name": "Portainer",
+          "detail": "Interface web de gestion des conteneurs Docker."
+        },
+        {
+          "name": "Reverse proxy",
+          "detail": "Publication sécurisée de services web derrière un point d’entrée unique."
+        },
+        {
+          "name": "Certificats SSL",
+          "detail": "Installation et renouvellement des certificats HTTPS."
+        },
+        {
+          "name": "Serveur mail Linux",
+          "detail": "Configuration et maintenance d’un serveur de messagerie."
+        },
+        {
+          "name": "Powermail",
+          "detail": "Gestion de la messagerie électronique."
+        },
+        {
+          "name": "Nextcloud",
+          "detail": "Stockage et partage de fichiers auto-hébergé."
+        },
+        {
+          "name": "WordPress",
+          "detail": "Maintenance, mises à jour et dépannage de sites."
+        },
+        {
+          "name": "Joomla",
+          "detail": "Maintenance et mises à jour de sites Joomla."
+        },
+        {
+          "name": "PrestaShop",
+          "detail": "Maintenance de boutiques en ligne."
+        }
+      ]
+    },
+    {
+      "title": "Sécurité & sauvegarde",
+      "items": [
+        {
+          "name": "CSF / LFD",
+          "detail": "Pare-feu serveur et détection des tentatives d’intrusion."
+        },
+        {
+          "name": "ModSecurity",
+          "detail": "Pare-feu applicatif web (WAF) contre les attaques."
+        },
+        {
+          "name": "Host Access Control",
+          "detail": "Restriction des accès aux services par adresse IP."
+        },
+        {
+          "name": "Pare-feu",
+          "detail": "Filtrage du trafic réseau entrant et sortant."
+        },
+        {
+          "name": "pfSense",
+          "detail": "Pare-feu et routeur open source."
+        },
+        {
+          "name": "Sauvegardes incrémentielles",
+          "detail": "Sauvegarde des seules modifications depuis la dernière copie."
+        },
+        {
+          "name": "rclone",
+          "detail": "Synchronisation et sauvegarde de fichiers vers le cloud."
+        }
+      ]
+    },
+    {
+      "title": "Réseau & télécoms",
+      "items": [
+        {
+          "name": "TCP/IP",
+          "detail": "Fondamentaux des réseaux : adressage, routage, ports."
+        },
+        {
+          "name": "LAN / WAN",
+          "detail": "Réseaux locaux et liaisons entre sites."
+        },
+        {
+          "name": "VLAN",
+          "detail": "Segmentation du réseau local en sous-réseaux isolés."
+        },
+        {
+          "name": "SD-WAN Cisco Meraki",
+          "detail": "Interconnexion des sites gérée depuis le cloud."
+        },
+        {
+          "name": "VPN site à site",
+          "detail": "Tunnel chiffré permanent entre deux sites."
+        },
+        {
+          "name": "OpenVPN / VPN nomade",
+          "detail": "Accès distant sécurisé pour les collaborateurs en déplacement."
+        },
+        {
+          "name": "Cisco routing & switching",
+          "detail": "Configuration de routeurs et commutateurs Cisco."
+        },
+        {
+          "name": "DNS / DHCP",
+          "detail": "Résolution de noms et attribution automatique des adresses IP."
+        },
+        {
+          "name": "SSH / FTP",
+          "detail": "Accès distant sécurisé aux serveurs et transfert de fichiers."
+        },
+        {
+          "name": "VoIP",
+          "detail": "Téléphonie sur IP."
+        },
+        {
+          "name": "Wi-Fi",
+          "detail": "Déploiement et configuration des réseaux sans fil."
+        },
+        {
+          "name": "GSM",
+          "detail": "Réseaux de téléphonie mobile."
+        },
+        {
+          "name": "Fibre optique",
+          "detail": "Liaisons haut débit par fibre."
+        }
+      ]
+    },
+    {
+      "title": "Virtualisation, cloud & supervision",
+      "items": [
+        {
+          "name": "VMware",
+          "detail": "Virtualisation de serveurs et de postes."
+        },
+        {
+          "name": "Proxmox",
+          "detail": "Plateforme open source de virtualisation et de conteneurs."
+        },
+        {
+          "name": "VirtualBox",
+          "detail": "Machines virtuelles pour tests et maquettes."
+        },
+        {
+          "name": "Azure",
+          "detail": "Cloud Microsoft."
+        },
+        {
+          "name": "Google Cloud",
+          "detail": "Cloud Google."
+        },
+        {
+          "name": "Grafana",
+          "detail": "Tableaux de bord de supervision."
+        },
+        {
+          "name": "Prometheus",
+          "detail": "Collecte de métriques et alertes."
+        }
+      ]
+    },
+    {
+      "title": "Scripts & développement",
+      "items": [
+        {
+          "name": "PowerShell",
+          "detail": "Scripts d’automatisation Windows et Microsoft 365."
+        },
+        {
+          "name": "Bash",
+          "detail": "Scripts d’automatisation sous Linux."
+        },
+        {
+          "name": "Batch",
+          "detail": "Scripts Windows (.bat) pour les tâches simples."
+        },
+        {
+          "name": "Python",
+          "detail": "Scripts et développement (Django)."
+        },
+        {
+          "name": "PHP",
+          "detail": "Développement et débogage web côté serveur."
+        },
+        {
+          "name": "API REST",
+          "detail": "Intégration et automatisation entre applications."
+        },
+        {
+          "name": "MySQL",
+          "detail": "Base de données relationnelle."
+        },
+        {
+          "name": "MongoDB",
+          "detail": "Base de données NoSQL orientée documents."
+        },
+        {
+          "name": "HTML / CSS / JS",
+          "detail": "Bases du développement web."
+        },
+        {
+          "name": "UML / Merise",
+          "detail": "Modélisation de systèmes et de bases de données."
+        }
+      ]
+    },
+    {
+      "title": "IA & outils",
+      "items": [
+        {
+          "name": "Agents IA",
+          "detail": "Assistants IA capables d’exécuter des tâches."
+        },
+        {
+          "name": "RAG",
+          "detail": "IA qui répond à partir de documents internes."
+        },
+        {
+          "name": "VS Code",
+          "detail": "Éditeur de code."
+        },
+        {
+          "name": "PuTTY",
+          "detail": "Client SSH pour l’administration à distance."
+        },
+        {
+          "name": "Cisco Packet Tracer",
+          "detail": "Simulation de réseaux Cisco."
+        }
+      ]
+    }
+  ]
+}

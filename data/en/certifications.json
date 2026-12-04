@@ -1,0 +1,17 @@
+[
+  {
+    "code": "MG",
+    "title": "Malagasy",
+    "description": "Native language."
+  },
+  {
+    "code": "FR",
+    "title": "French",
+    "description": "Spoken and written (academic level)."
+  },
+  {
+    "code": "EN",
+    "title": "English",
+    "description": "Mainly written."
+  }
+]

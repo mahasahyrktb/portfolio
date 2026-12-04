@@ -1,0 +1,345 @@
+{
+  "groups": [
+    {
+      "title": "Microsoft 365 & identity",
+      "items": [
+        {
+          "name": "Microsoft Entra ID (Azure AD)",
+          "detail": "Microsoft cloud directory: accounts, groups, access and external guests."
+        },
+        {
+          "name": "Microsoft 365",
+          "detail": "Collaboration suite: user, licence and service management."
+        },
+        {
+          "name": "Exchange",
+          "detail": "Microsoft email: mailboxes, aliases, transport rules."
+        },
+        {
+          "name": "Teams",
+          "detail": "Chat, meetings and team collaboration."
+        },
+        {
+          "name": "SharePoint",
+          "detail": "Document sharing and management for teams."
+        },
+        {
+          "name": "Power Automate",
+          "detail": "No-code automation of tasks and workflows."
+        },
+        {
+          "name": "Power Apps",
+          "detail": "Building simple business apps without code."
+        },
+        {
+          "name": "Microsoft Graph",
+          "detail": "Microsoft API to automate Microsoft 365 administration."
+        }
+      ]
+    },
+    {
+      "title": "Endpoints & support",
+      "items": [
+        {
+          "name": "Intune",
+          "detail": "Device management: enrolment, policies, updates."
+        },
+        {
+          "name": "Fleet",
+          "detail": "Device inventory and health tracking (osquery)."
+        },
+        {
+          "name": "GLPI",
+          "detail": "IT asset inventory and ticket management."
+        },
+        {
+          "name": "osTicket",
+          "detail": "Handling user requests and incidents."
+        },
+        {
+          "name": "Microsoft Defender (EDR)",
+          "detail": "Threat detection and response on endpoints."
+        },
+        {
+          "name": "KeePass",
+          "detail": "Secure password vault."
+        },
+        {
+          "name": "TeamViewer",
+          "detail": "Remote control for user support."
+        }
+      ]
+    },
+    {
+      "title": "Operating systems",
+      "items": [
+        {
+          "name": "Linux (CentOS, AlmaLinux, Debian)",
+          "detail": "Administration of production Linux servers."
+        },
+        {
+          "name": "Windows",
+          "detail": "Installing, configuring and troubleshooting Windows workstations."
+        },
+        {
+          "name": "macOS",
+          "detail": "Supporting and configuring Apple computers."
+        },
+        {
+          "name": "Android",
+          "detail": "Setting up and managing mobile devices."
+        }
+      ]
+    },
+    {
+      "title": "Servers & web hosting",
+      "items": [
+        {
+          "name": "WHM / cPanel",
+          "detail": "Administration of shared web hosting servers."
+        },
+        {
+          "name": "Apache",
+          "detail": "Web server: virtual hosts, modules, configuration."
+        },
+        {
+          "name": "OpenLiteSpeed",
+          "detail": "High-performance web server for PHP and WordPress sites."
+        },
+        {
+          "name": "Docker",
+          "detail": "Running applications in containers."
+        },
+        {
+          "name": "Portainer",
+          "detail": "Web interface to manage Docker containers."
+        },
+        {
+          "name": "Reverse proxy",
+          "detail": "Secure publishing of web services behind a single entry point."
+        },
+        {
+          "name": "SSL certificates",
+          "detail": "Installing and renewing HTTPS certificates."
+        },
+        {
+          "name": "Linux mail server",
+          "detail": "Setting up and maintaining a mail server."
+        },
+        {
+          "name": "Powermail",
+          "detail": "Email management."
+        },
+        {
+          "name": "Nextcloud",
+          "detail": "Self-hosted file storage and sharing."
+        },
+        {
+          "name": "WordPress",
+          "detail": "Website maintenance, updates and troubleshooting."
+        },
+        {
+          "name": "Joomla",
+          "detail": "Maintenance and updates of Joomla sites."
+        },
+        {
+          "name": "PrestaShop",
+          "detail": "Online store maintenance."
+        }
+      ]
+    },
+    {
+      "title": "Security & backup",
+      "items": [
+        {
+          "name": "CSF / LFD",
+          "detail": "Server firewall and intrusion attempt detection."
+        },
+        {
+          "name": "ModSecurity",
+          "detail": "Web application firewall (WAF) against attacks."
+        },
+        {
+          "name": "Host Access Control",
+          "detail": "Restricting service access by IP address."
+        },
+        {
+          "name": "Firewall",
+          "detail": "Filtering inbound and outbound network traffic."
+        },
+        {
+          "name": "pfSense",
+          "detail": "Open-source firewall and router."
+        },
+        {
+          "name": "Incremental backups",
+          "detail": "Backing up only the changes since the last copy."
+        },
+        {
+          "name": "rclone",
+          "detail": "File sync and backup to cloud storage."
+        }
+      ]
+    },
+    {
+      "title": "Networking & telecoms",
+      "items": [
+        {
+          "name": "TCP/IP",
+          "detail": "Networking fundamentals: addressing, routing, ports."
+        },
+        {
+          "name": "LAN / WAN",
+          "detail": "Local networks and links between sites."
+        },
+        {
+          "name": "VLAN",
+          "detail": "Splitting the local network into isolated segments."
+        },
+        {
+          "name": "SD-WAN Cisco Meraki",
+          "detail": "Cloud-managed interconnection of sites."
+        },
+        {
+          "name": "Site-to-site VPN",
+          "detail": "Permanent encrypted tunnel between two sites."
+        },
+        {
+          "name": "OpenVPN / remote-access VPN",
+          "detail": "Secure remote access for travelling staff."
+        },
+        {
+          "name": "Cisco routing & switching",
+          "detail": "Configuring Cisco routers and switches."
+        },
+        {
+          "name": "DNS / DHCP",
+          "detail": "Name resolution and automatic IP addressing."
+        },
+        {
+          "name": "SSH / FTP",
+          "detail": "Secure remote server access and file transfer."
+        },
+        {
+          "name": "VoIP",
+          "detail": "Voice over IP telephony."
+        },
+        {
+          "name": "Wi-Fi",
+          "detail": "Deploying and configuring wireless networks."
+        },
+        {
+          "name": "GSM",
+          "detail": "Mobile telephone networks."
+        },
+        {
+          "name": "Fibre optics",
+          "detail": "High-speed fibre links."
+        }
+      ]
+    },
+    {
+      "title": "Virtualisation, cloud & monitoring",
+      "items": [
+        {
+          "name": "VMware",
+          "detail": "Server and desktop virtualisation."
+        },
+        {
+          "name": "Proxmox",
+          "detail": "Open-source virtualisation and container platform."
+        },
+        {
+          "name": "VirtualBox",
+          "detail": "Virtual machines for testing and labs."
+        },
+        {
+          "name": "Azure",
+          "detail": "Microsoft cloud."
+        },
+        {
+          "name": "Google Cloud",
+          "detail": "Google cloud."
+        },
+        {
+          "name": "Grafana",
+          "detail": "Monitoring dashboards."
+        },
+        {
+          "name": "Prometheus",
+          "detail": "Metrics collection and alerting."
+        }
+      ]
+    },
+    {
+      "title": "Scripting & development",
+      "items": [
+        {
+          "name": "PowerShell",
+          "detail": "Automation scripts for Windows and Microsoft 365."
+        },
+        {
+          "name": "Bash",
+          "detail": "Automation scripts on Linux."
+        },
+        {
+          "name": "Batch",
+          "detail": "Windows (.bat) scripts for simple tasks."
+        },
+        {
+          "name": "Python",
+          "detail": "Scripting and development (Django)."
+        },
+        {
+          "name": "PHP",
+          "detail": "Server-side web development and debugging."
+        },
+        {
+          "name": "API REST",
+          "detail": "Integration and automation between applications."
+        },
+        {
+          "name": "MySQL",
+          "detail": "Relational database."
+        },
+        {
+          "name": "MongoDB",
+          "detail": "Document-oriented NoSQL database."
+        },
+        {
+          "name": "HTML / CSS / JS",
+          "detail": "Web development fundamentals."
+        },
+        {
+          "name": "UML / Merise",
+          "detail": "System and database modelling."
+        }
+      ]
+    },
+    {
+      "title": "AI & tools",
+      "items": [
+        {
+          "name": "AI agents",
+          "detail": "AI assistants able to carry out tasks."
+        },
+        {
+          "name": "RAG",
+          "detail": "AI that answers from internal documents."
+        },
+        {
+          "name": "VS Code",
+          "detail": "Code editor."
+        },
+        {
+          "name": "PuTTY",
+          "detail": "SSH client for remote administration."
+        },
+        {
+          "name": "Cisco Packet Tracer",
+          "detail": "Cisco network simulation."
+        }
+      ]
+    }
+  ]
+}

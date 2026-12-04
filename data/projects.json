@@ -1,0 +1,35 @@
+[
+  {
+    "title": "Gestion de parc multi-sites",
+    "description": "Organisation et suivi d’un parc de plus de 200 postes répartis entre Antananarivo et Tamatave : inventaire, stocks et ticketing.",
+    "tags": [
+      "Ticketing",
+      "Inventaire",
+      "Support"
+    ]
+  },
+  {
+    "title": "Accès distant sécurisé",
+    "description": "Mise en place d’un VPN pour connecter les utilisateurs aux ressources de l’entreprise en toute sécurité.",
+    "tags": [
+      "VPN",
+      "Sécurité"
+    ]
+  },
+  {
+    "title": "Supervision réseau",
+    "description": "Surveillance de la disponibilité et des performances du réseau pour détecter les incidents au plus tôt.",
+    "tags": [
+      "Net Monitor",
+      "TCP/IP"
+    ]
+  },
+  {
+    "title": "Sauvegarde et sécurité des données",
+    "description": "Application d’une stratégie de sauvegarde et gestion des droits d’accès selon la politique de sécurité du groupe.",
+    "tags": [
+      "Sauvegarde",
+      "Droits d’accès"
+    ]
+  }
+]

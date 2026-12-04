@@ -1,0 +1,54 @@
+[
+  {
+    "period": "11/2021 — Present",
+    "title": "Network & Systems Administrator",
+    "company": "Taratasy",
+    "description": "Management of the company’s Microsoft 365 environment, workstations, Linux web hosting servers and network.",
+    "highlights": [
+      "Identity management in Entra ID and Microsoft 365: account creation and removal, groups, permissions, licences, guest and external users",
+      "Device management with Intune: device enrolment, policy deployment (PowerShell / Batch scripts or configuration profiles) and update policies",
+      "Linux server administration (CentOS, AlmaLinux) with WHM / cPanel: IP and access management, quotas, bandwidth, SSL certificates, reverse proxy",
+      "Server hardening: CSF / LFD, ModSecurity, Host Access Control, firewall; endpoint protection with Microsoft Defender (EDR)",
+      "Incremental server backups, Docker / Portainer containers and monitoring with Grafana and Prometheus",
+      "Website maintenance (WordPress, Joomla, PrestaShop): updates, health checks, debugging and bug fixing",
+      "Networking: Cisco Meraki SD-WAN, site-to-site and remote-access VPN (OpenVPN), VLANs",
+      "Automation with Power Automate, Power Apps and Microsoft Graph; deployment of AI agents (RAG)"
+    ]
+  },
+  {
+    "period": "10/2020 — 2021",
+    "title": "IT Asset & Internal Network Manager",
+    "company": "BLUELINE Madagascar",
+    "description": "In charge of the information system and IT assets (200+ workstations) of Blueline branches across 3 sites: Antananarivo (2 sites) and Toamasina.",
+    "highlights": [
+      "Administration and operational maintenance of the information system",
+      "Management of local networks and internet access, monitoring of the technical infrastructure",
+      "Enforcement of the security policy: access rights, data protection and backups",
+      "Incident tracking through ticketing, from report to closure, and user support",
+      "Inventory management (computers, telephony, printers) and coordination of IT activities"
+    ]
+  },
+  {
+    "period": "12/2018 — 03/2020",
+    "title": "Network & Systems Administrator",
+    "company": "RAMARTOUR Madagascar",
+    "description": "Administration and maintenance of the information system for 50+ workstations.",
+    "highlights": [
+      "Deployment of a VPN and network monitoring (Net Monitor)",
+      "Management of user accounts and access, web server and backups",
+      "Hardware maintenance and repair, user support (software and hardware)"
+    ]
+  },
+  {
+    "period": "2015",
+    "title": "Technician Assistant",
+    "company": "TechnoAlarme",
+    "description": "Installation of security systems: cameras, alarms and detectors."
+  },
+  {
+    "period": "2014",
+    "title": "Internship",
+    "company": "ASECNA Madagascar — Ivato Airport",
+    "description": "Identification of air navigation beacons and monitoring of power generators."
+  }
+]
